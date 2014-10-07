@@ -1,5 +1,4 @@
 ## How to setup Google Analytics in Dashboard
-This setup will take a little time, please follow strictly the steps below :
 
 First you will need to setup your Google Analytics account. I asume you know how to do that and how to generate the code to insert in a HTML page. Now you have the code, you will change a configuration key in the file `config/xeta.php` :
 ![Analytics Tracker](https://cloud.githubusercontent.com/assets/8210023/4535894/b56c8bda-4dbc-11e4-93ad-e7e5e1fe167f.png)
@@ -27,8 +26,8 @@ Now we will setup the Google Analytics API, this setup will **take a little time
     * `'start_date' => '2014-08-01'` (For exemple)
     * `'client_id' => 150859763316-ml1ur664lsu2q4k4rpv7r1fc2bedi7pe@developer.gserviceaccount.com` (For Exemple)
     The `client_id` must be an email and look like this `xxxxxxxxxxx@developer.gserviceaccount.com`. You will found this email when you have Created your new Client ID :
-![client_id](https://cloud.githubusercontent.com/assets/8210023/4535755/2a47300c-4dba-11e4-836d-b8762c8ea6d1.png)
-    * `'profile_id' => 'ga:58288350'` (For exemple) You will found this ID, in your Google Analytics Account : `Admin` => `View column` => `View Settings` : 
+![client_id](https://cloud.githubusercontent.com/assets/8210023/4536086/cf6f4d4e-4dbf-11e4-9284-59f0f8de63b7.png)
+    * `'profile_id' => 'ga:58288350'` (For exemple) You will found this ID, in your Google Analytics Account : `Admin` => `View column` => `View Settings` : **Don't forget to add `ga:` before the ID**
 ![View Settings](https://cloud.githubusercontent.com/assets/8210023/4535810/09e592da-4dbb-11e4-87bd-fc9d73509047.png) and `View ID` :
 ![View ID](https://cloud.githubusercontent.com/assets/8210023/4535829/8fcba9c0-4dbb-11e4-90ee-4c9236c8a583.png)
     * `'private_key' => __DIR__ . '/analytics-certificate.p12'` Now you will download a certificate file with a `.p12` extension and rename this file in `analytics-certificate.p12` and put this file into `config/analytics-certificate.p12` like this :
