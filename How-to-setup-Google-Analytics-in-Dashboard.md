@@ -33,6 +33,10 @@ Now we will setup the Google Analytics API, this setup will **take a little time
     * `'private_key' => __DIR__ . '/analytics-certificate.p12'` Now you will download a certificate file with a `.p12` extension and rename this file in `analytics-certificate.p12` and put this file into `config/analytics-certificate.p12` like this :
 ![analytics-certificate](https://cloud.githubusercontent.com/assets/8210023/4535860/1d19b074-4dbc-11e4-973e-9b2198c15abe.png) The certificate can be download here : 
 ![download certificated](https://cloud.githubusercontent.com/assets/8210023/4535867/46db9904-4dbc-11e4-84a1-0beee7dcfaaa.png)
+* Set the authorization in your Google Analytics : `Admin` => `Property` => `Manage Users` 
+![screenshot_19](https://cloud.githubusercontent.com/assets/8210023/4536201/03d496e6-4dc2-11e4-8962-3d6c80ba2a10.png)
+Change to `Collaborate and Read & Analyze` :
+![screenshot_20](https://cloud.githubusercontent.com/assets/8210023/4536198/fa9cfde8-4dc1-11e4-9ba0-94c5a8467f4b.png)
 
 **Don't forget to install the cURL extension on your server** !
 
