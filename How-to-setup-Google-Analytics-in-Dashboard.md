@@ -48,6 +48,11 @@ Congralutation, you have setup your first Google Analytics API ! :sweat_smile:
 #### Some errors that occurred when i installed my Analytics API
 * **Curl error (60): SSL Certificate problem: Unable to get local issuer certificate**
 
-This error means that the cURL extension is not properly configured. Go to http://curl.haxx.se/docs/caextract.html and download the file `cacert.pem`. Put this file where you want, but idealy, i have placed this file into `C:\Program Files (x86)\Wamp\bin\php\php5.5.12\cacert.pem`. When you have done this, open your **php.ini** and search `curl.cainfo` and uncomment the line by removing the `#` and setup like this `curl.cainfo = "C:\Program Files (x86)\Wamp\bin\php\php5.5.12\cacert.pem"`, save and restart your server.
+This error means that the cURL extension is not properly configured. 
+* Go to http://curl.haxx.se/docs/caextract.html and download the file `cacert.pem`.
+* Put this file where you want, but idealy, i have placed this file into : 
+`C:\Program Files (x86)\Wamp\bin\php\php5.5.12\cacert.pem`.
+* Open your **php.ini** and search `curl.cainfo` and uncomment the line by removing the `#` and setup like this :
+`curl.cainfo = "C:\Program Files (x86)\Wamp\bin\php\php5.5.12\cacert.pem"`, save and restart your server.
 
 If you had some error and you successfully resolved your error, please contact me and i will add your error in this list to help people. :smile: 
