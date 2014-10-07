@@ -1,3 +1,6 @@
+#### Requirements
+:package: PHP cURL extension http://php.net/manual/fr/book.curl.php
+
 #### Create your Google Analytics Account
 
 First you will need to setup your Google Analytics account. I asume you know how to do that and how to generate the code to insert in a HTML page. Now you have the code, you will change a configuration key in the file `config/xeta.php` :
@@ -39,11 +42,10 @@ Now we will setup the Google Analytics API, this setup will **take a little time
 Change to `Collaborate and Read & Analyze` :
 ![screenshot_20](https://cloud.githubusercontent.com/assets/8210023/4536198/fa9cfde8-4dc1-11e4-9ba0-94c5a8467f4b.png)
 
-**Don't forget to install the cURL extension on your server** !
-
 Congralutation, you have setup your first Google Analytics API ! :sweat_smile:
 
-## Some errors that occurred when i installed my Analytics API
+
+#### Some errors that occurred when i installed my Analytics API
 * **Curl error (60): SSL Certificate problem: Unable to get local issuer certificate**
 
 This error means that the cURL extension is not properly configured. Go to http://curl.haxx.se/docs/caextract.html and download the file `cacert.pem`. Put this file where you want, but idealy, i have placed this file into `C:\Program Files (x86)\Wamp\bin\php\php5.5.12\cacert.pem`. When you have done this, open your **php.ini** and search `curl.cainfo` and uncomment the line by removing the `#` and setup like this `curl.cainfo = "C:\Program Files (x86)\Wamp\bin\php\php5.5.12\cacert.pem"`, save and restart your server.
