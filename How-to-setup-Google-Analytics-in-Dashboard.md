@@ -1,9 +1,10 @@
-## How to setup Google Analytics in Dashboard
+#### Create your Google Analytics Account
 
 First you will need to setup your Google Analytics account. I asume you know how to do that and how to generate the code to insert in a HTML page. Now you have the code, you will change a configuration key in the file `config/xeta.php` :
 ![Analytics Tracker](https://cloud.githubusercontent.com/assets/8210023/4535894/b56c8bda-4dbc-11e4-93ad-e7e5e1fe167f.png)
 You just need to set your code tracker, the code to insert in a HTML page is **already setup** (In `src/Template/Element/google-analytics.ctp`)
 
+#### Configure your Google Analytics API
 Now we will setup the Google Analytics API, this setup will **take a little time**, please follow **strictly** the steps below :
 * Create a [Google Project](https://console.developers.google.com/project). The page look like this :
 ![pqgkzra](https://cloud.githubusercontent.com/assets/8210023/4535637/ba9d475c-4db7-11e4-8ec7-67db9ea49703.png)
