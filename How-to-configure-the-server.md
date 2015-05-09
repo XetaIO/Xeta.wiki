@@ -1,7 +1,7 @@
 There is nothing special to configure to get Xeta working on a server.
 
 But, to get the Session working properly, you will need to configure 2 keys in your `php.ini`.
-Thoses keys are used to define when the server must deleted the expired sessions in the database.
+Thoses keys are used to define when the server must delete the expired sessions in the database.
 To see where your `php.ini` is located, just create a PHP file and put this code :
 ```php
 <?php
